@@ -52,6 +52,7 @@ OpenClaw must not deploy, restart, delete, or reconfigure Coolify/Tailscale thro
 | [`app-dashboard-inventory`](skills/app-dashboard-inventory/SKILL.md) | Dashboard apps catalogue → `/data/apps/inventory/app-dashboard.yaml` |
 | [`check-tailnet-urls`](skills/diagnostics/check_tailnet_urls/SKILL.md) | Probe UI URLs from app-dashboard; report reachable / unreachable |
 | [`diagnose-tailnet-service`](skills/diagnostics/diagnose_tailnet_service/SKILL.md) | Deep-diagnose one Tailnet UI hostname (DNS/HTTP/Docker/Serve) |
+| [`diagnose-coolify-deploy`](skills/diagnostics/diagnose_coolify_deploy/SKILL.md) | Coolify deploy history + local compose/git forensics |
 | [`infrastructure-inventory`](skills/infrastructure-inventory/SKILL.md) | Full Coolify (+ Tailscale later) correlation refresh |
 
 **Next (not built yet):** `inventory_coolify_insert_ids` and `inventory_tailnet_insert_ids` — walk the flat lists and fill basic identifying fields per id.
